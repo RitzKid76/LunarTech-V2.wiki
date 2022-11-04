@@ -1,1 +1,1 @@
-https://lunartech.fandom.com/f
+https://lunartech.fandom.com/wiki/Special:AllPages
